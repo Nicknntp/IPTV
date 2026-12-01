@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "channels": [
     { "name": "Channel 5 HD", "number": 1, "logo": "https://i.imgur.com/wOIaqg7.png",
       "sources": [ { "url": "https://nodelive.thaitv5hd.com/hls/tv5hdlive-for-thaitv5hdcom/master.m3u8" } ] },
